@@ -10,7 +10,7 @@ Search volume is unknown unless a dated, country-specific tool export supports i
 
 Drafts live in `drafts/`. They are not published articles. Only link to published destinations in public copy. Planned article links stay in the registry until the target exists. Avoid creating multiple articles that answer the same primary intent.
 
-For every publication: review factual claims and sources; verify author attribution; build an accessible public article page; add real publication dates, canonical and social metadata, Article/Breadcrumb structured data and a sitemap entry; update registry status; add contextual links from relevant existing pages and link back to the Insights hub. Do not treat Markdown drafts as a substitute for public readable pages.
+For every publication: review factual claims and sources; verify author attribution; build an accessible public article page; add real publication dates, canonical and social metadata, Article/Breadcrumb structured data and a sitemap entry; update registry status; add contextual links from relevant existing pages and link back to the Insights hub. Keep each cover image's production path, descriptive alt text and any needed caption with the draft and tracker. Do not treat Markdown drafts as a substitute for public readable pages.
 
 Images should explain the decision, not decorate filler. Use an original comparison cover and keep comparison tables as accessible HTML. Store only the optimized production asset when a larger source export is not required.
 

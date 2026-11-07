@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-27",
+  "updated": "2026-11-07",
   "language": "en",
   "audience": "International small-business owners",
   "articles": [
@@ -16,13 +16,10 @@
       "existing_links": [
         "/wordpress-development.html",
         "/web-development.html",
-        "/index.html#contact"
+        "/index.html#contact",
+        "/insights/website-cost/"
       ],
       "future_links": [
-        {
-          "id": "website-cost",
-          "context": "First-year and ongoing cost comparison"
-        },
         {
           "id": "wordpress-speed",
           "context": "Performance and image optimization"
@@ -43,13 +40,36 @@
     {
       "id": "website-cost",
       "title": "Small Business Website Costs: What to Include in Your Budget",
-      "status": "idea",
+      "status": "published",
+      "file": "drafts/website-cost.md",
+      "planned_url": "/insights/website-cost/",
       "focus_keyword": "small business website cost",
+      "intent": "Understand and compare the costs involved in commissioning a small business website",
       "volume": null,
-      "related": [
-        "wordpress-vs-custom",
-        "developer-brief"
-      ]
+      "volume_status": "Not verified; no country-specific keyword-tool data available",
+      "published_at": "2026-11-07",
+      "existing_links": [
+        "/insights/wordpress-vs-custom-website/",
+        "/web-development.html",
+        "/index.html#contact"
+      ],
+      "page_file": "insights/website-cost/index.html",
+      "cover_image": "/public/insights/website-cost.webp",
+      "cover_alt": "Website budget worksheet grouping project setup, annual running costs and future upkeep",
+      "future_links": [
+        {
+          "id": "developer-brief",
+          "context": "Preparing a project brief and requesting comparable quotes"
+        }
+      ],
+      "images": [
+        {
+          "path": "/public/insights/website-cost.webp",
+          "alt": "Website budget worksheet grouping project setup, annual running costs and future upkeep",
+          "caption": "Plan for project work, recurring costs and future support, not only the initial build."
+        }
+      ],
+      "notes": "Published after reviewing article references. No unverified market prices or averages are claimed."
     },
     {
       "id": "wordpress-speed",

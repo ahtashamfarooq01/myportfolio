@@ -53,7 +53,7 @@ Ask each developer to separate:
 5. Maintenance, backups and support.
 6. Ownership, handover and future change requests.
 
-Compare the first year and a typical following year. Treat any estimate as scope-specific. A brochure website, an online shop and a customer portal should not share a single “small business website” price.
+Compare the first year and a typical following year. Treat any estimate as scope-specific. A brochure website, an online shop and a customer portal should not share a single “small business website” price. For a detailed quote checklist, read the [small business website cost guide](/insights/website-cost/).
 
 If you need help defining that scope, explore my [web development services](/web-development.html).
 
