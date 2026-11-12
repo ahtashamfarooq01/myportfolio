@@ -32,7 +32,7 @@ A modern, responsive portfolio website showcasing my skills as a Software Engine
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/ahtashamfarooq193-pixel/myportfolio.git
+git clone https://github.com/ahtashamfarooq01/myportfolio.git
 ```
 
 2. Serve the folder (the pages are plain static HTML):
@@ -51,9 +51,9 @@ multi-megabyte PNG is what the whole folder used to be.
 
 ## Contact
 
-- Email: ahtashamfarooq193@gmail.com
+- Email: ahtashamfarooq1045@gmail.com
 - Phone: +92 3011045479
-- GitHub: [@ahtashamfarooq193-pixel](https://github.com/ahtashamfarooq193-pixel)
+- GitHub: [@ahtashamfarooq01](https://github.com/ahtashamfarooq01)
 - LinkedIn: [ahtasham-webdev](https://www.linkedin.com/in/ahtasham-webdev/)
 - Instagram: [@shamii_8628](https://instagram.com/shamii_8628)
 
