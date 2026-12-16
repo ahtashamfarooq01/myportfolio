@@ -17,7 +17,7 @@ A small fix can put missing information in reach. A redesign changes how visitor
 
 ## Start with the job a customer came to do
 
-Choose one task that matters to the business. For a plumbing company, that might be “check coverage and request a boiler repair.” Start on the service page, since someone searching for a repair may never see your homepage. Follow the journey all the way through. Submit an agreed test enquiry, check which inbox receives it and see whether the customer gets a clear confirmation.
+Choose one task that matters to the business. For a plumbing company, that might be “check coverage and request a boiler repair.” Start on the service page, since someone searching for a repair may never see your homepage. Follow the journey all the way through. Submit an agreed test enquiry, check which inbox receives it and see whether the customer gets a clear confirmation. Use the [W3C accessibility checklist](https://www.w3.org/WAI/test-evaluate/preliminary/) to check whether visitors can read the form labels and move between fields with a keyboard.
 
 Write down the first step that fails. “The website feels dated” gives a developer little to investigate. “On a phone, the coverage link sits below the enquiry form, so customers enter their details before they discover we cannot serve them” gives you a change you can try and a result you can check.
 
@@ -45,6 +45,6 @@ Ask each supplier to identify the pages, content and integrations they will keep
 
 ## Protect what already brings in work
 
-Before either project starts, list the service pages customers already land on, the phone numbers they call and the forms that produce genuine enquiries. Record a baseline you can revisit, such as how many callers in a typical week ask about coverage. If a page address changes, map its old address to the closest relevant new page and test the redirect. After launch, repeat the original phone test and confirm delivery with the receptionist. A success message on the screen only proves that the customer saw a success message.
+Before either project starts, list the service pages customers already land on, the phone numbers they call and the forms that produce genuine enquiries. Record a baseline you can revisit, such as how many callers in a typical week ask about coverage. If a page address changes, map its old address to the closest relevant new page and test the redirect. For a page-by-page migration plan, follow the [Google Search Central guide to changing URLs](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes). After launch, repeat the original phone test and confirm delivery with the receptionist. A success message on the screen only proves that the customer saw a success message.
 
 For the plumbing business, the decision comes down to two observations: can a customer find the right answer, and can staff keep that answer accurate? Start with the smallest change that solves both. If you're [discussing the project with a developer](/index.html#contact), bring the troublesome page, one customer task and one example of what your team has to fix by hand. Those three things make a better brief than “we need a new website.”
